@@ -3,3 +3,5 @@
 https://rendjee.github.io/IP/lab2/journal.html
 ## Лабораторная 34 Жареные пельмени
 https://rendjee.github.io/IP/before_29/index.html
+## Лабораторная 37 Жареные пельмени
+https://rendjee.github.io/IP/lec34/index.html
